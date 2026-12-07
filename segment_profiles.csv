@@ -1,0 +1,5 @@
+Segment,Patients,Base_Share_Pct,Revenue_Share_Pct,Avg_ALOS_Days,Avg_Bed_Occupancy_Pct,Readmission_30d_Pct,Recommended_Action,Est_Cost_INR_Lakhs,Est_Annual_Benefit_INR_Lakhs
+High-Value Chronic Care,13600,16.0,42.0,4.8,86.0,18.5,Dedicated care coordinator & chronic care plan,12.0,45.0
+Frequent OPD Loyalists,23800,28.0,31.0,1.4,62.0,5.2,Preventive lab bundles via WhatsApp,6.0,28.0
+Seasonal & Episodic,28900,34.0,19.0,2.1,71.0,7.8,Pre-monsoon/winter vaccine & teleconsult campaigns,5.0,18.0
+Low-Engagement Walk-ins,18700,22.0,8.0,0.5,44.0,2.1,Self-service kiosks & automated reminders,3.0,11.0
