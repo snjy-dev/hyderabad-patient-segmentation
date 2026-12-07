@@ -43,6 +43,15 @@ A Hyderabad network of four community clinics treated all patients, departments,
 ### 3. Temporal Stability — H1 to H2 Segment Migration Matrix (`84.6%` Stability)
 ![H1 to H2 Segment Migration Matrix](segment_migration_matrix.png)
 
+Tech Stack
+Language: Python 3.x
+
+Data Processing: Pandas, NumPy, Regex (re)
+
+Modeling & Statistics: Scikit-learn (StandardScaler, KMeans, silhouette_score), SciPy
+
+Visualization & Reporting: Matplotlib, Seaborn, Jupyter Notebook, MS Excel
+
 ---
 
 ## Repository Structure
@@ -53,3 +62,5 @@ A Hyderabad network of four community clinics treated all patients, departments,
 ├── segment_kpi_dashboard.png          # 4-panel KPI comparison across segments
 ├── segment_migration_matrix.png       # H1 vs. H2 segment transition heatmap
 └── README.md                          # Project documentation
+
+
